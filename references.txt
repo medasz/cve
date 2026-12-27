@@ -12273,6 +12273,7 @@ CVE-2008-1280 - http://aluigi.altervista.org/adv/acroagent-adv.txt
 CVE-2008-1281 - https://www.exploit-db.com/exploits/5230
 CVE-2008-1283 - http://securityreason.com/securityalert/3725
 CVE-2008-1284 - http://securityreason.com/securityalert/3726
+CVE-2008-1294 - http://www.redhat.com/support/errata/RHSA-2008-0612.html
 CVE-2008-1295 - https://www.exploit-db.com/exploits/5231
 CVE-2008-1297 - https://www.exploit-db.com/exploits/5226
 CVE-2008-1302 - http://aluigi.altervista.org/adv/perforces-adv.txt
@@ -12867,6 +12868,7 @@ CVE-2008-2131 - http://securityreason.com/securityalert/3862
 CVE-2008-2131 - http://users.own-hero.net/~decoder/advisories/mvnforum-jsxss.txt
 CVE-2008-2132 - https://www.exploit-db.com/exploits/5556
 CVE-2008-2135 - https://www.exploit-db.com/exploits/5559
+CVE-2008-2136 - http://www.redhat.com/support/errata/RHSA-2008-0612.html
 CVE-2008-2136 - http://www.ubuntu.com/usn/usn-625-1
 CVE-2008-2137 - http://kerneltrap.org/mailarchive/git-commits-head/2008/5/8/1760604
 CVE-2008-2137 - http://www.ubuntu.com/usn/usn-625-1
@@ -13310,6 +13312,7 @@ CVE-2008-2811 - http://www.redhat.com/support/errata/RHSA-2008-0549.html
 CVE-2008-2811 - http://www.vupen.com/english/advisories/2009/0977
 CVE-2008-2811 - https://bugzilla.mozilla.org/show_bug.cgi?id=439735
 CVE-2008-2811 - https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9865
+CVE-2008-2812 - http://www.redhat.com/support/errata/RHSA-2008-0612.html
 CVE-2008-2813 - https://www.exploit-db.com/exploits/5813
 CVE-2008-2815 - https://www.exploit-db.com/exploits/5832
 CVE-2008-2816 - https://www.exploit-db.com/exploits/5828
@@ -36316,6 +36319,7 @@ CVE-2014-3805 - https://www.exploit-db.com/exploits/42709/
 CVE-2014-3806 - http://packetstormsecurity.com/files/126550/VM-Turbo-Operations-Manager-4.5.x-Directory-Traversal.html
 CVE-2014-3806 - http://www.exploit-db.com/exploits/33334
 CVE-2014-3807 - http://packetstormsecurity.com/files/126645/BarracudaDrive-6.7.2-Cross-Site-Scripting.html
+CVE-2014-3808 - http://secpod.org/advisories/SecPod_Advistory_BarracudaDrive_6.7.1_Mult_XSS_Vuln.txt
 CVE-2014-3808 - http://secpod.org/blog/?p=2309
 CVE-2014-3810 - http://packetstormsecurity.com/files/127148/Dolphin-7.1.4-SQL-Injection.html
 CVE-2014-3826 - http://adamziaja.com/poc/201312-xss-mybb.html
@@ -108760,6 +108764,7 @@ CVE-2021-22241 - https://gitlab.com/gitlab-org/gitlab/-/issues/336460
 CVE-2021-22245 - https://gitlab.com/gitlab-org/gitlab/-/issues/255612
 CVE-2021-22248 - https://gitlab.com/gitlab-org/gitlab/-/issues/336074
 CVE-2021-2225 - https://www.oracle.com/security-alerts/cpuapr2021.html
+CVE-2021-22253 - https://gitlab.com/gitlab-org/gitlab/-/issues/323794
 CVE-2021-2226 - https://www.oracle.com/security-alerts/cpuapr2021.html
 CVE-2021-22261 - https://gitlab.com/gitlab-org/gitlab/-/issues/328389
 CVE-2021-2227 - https://www.oracle.com/security-alerts/cpuapr2021.html
@@ -123356,6 +123361,7 @@ CVE-2021-46417 - https://drive.google.com/drive/folders/1Yu4aVDdrgvs-F9jP3R8Cw7q
 CVE-2021-46418 - http://packetstormsecurity.com/files/166674/Telesquare-TLR-2855KS6-Arbitrary-File-Creation.html
 CVE-2021-46419 - http://packetstormsecurity.com/files/166675/Telesquare-TLR-2855KS6-Arbitrary-File-Deletion.html
 CVE-2021-46419 - https://drive.google.com/drive/folders/1TWw3Oy0wZImSHK_hj-tKkbn9sFgqqySp
+CVE-2021-46420 - https://drive.google.com/file/d/1ubNqP3c_AheIPgdVsF6SZuLNDu4uRDuf/view?usp=sharing
 CVE-2021-46421 - https://drive.google.com/file/d/17y764rRfgab2EhYMEqCIYh__5sOTigqe/view?usp=sharing
 CVE-2021-46422 - http://packetstormsecurity.com/files/167201/SDT-CW3B1-1.1.0-Command-Injection.html
 CVE-2021-46422 - http://packetstormsecurity.com/files/167387/Telesquare-SDT-CW3B1-1.1.0-Command-Injection.html
@@ -124090,7 +124096,9 @@ CVE-2021-48006 - https://github.com/pmmp/PocketMine-MP/commit/4d37b79ff7f9d9452e
 CVE-2021-48006 - https://github.com/pmmp/PocketMine-MP/security/advisories/GHSA-j5qg-w9jg-3wg3
 CVE-2021-48007 - https://github.com/pmmp/PocketMine-MP/commit/fb20bb38327b4c08ee3976640cd0dd547388a638
 CVE-2021-48007 - https://github.com/pmmp/PocketMine-MP/security/advisories/GHSA-fm35-jgg3-3grx
+CVE-2021-48010 - https://github.com/418sec/find-process/pull/1
 CVE-2021-48010 - https://github.com/yibn2008/find-process/issues/42
+CVE-2021-48010 - https://github.com/yibn2008/find-process/pull/44
 CVE-2021-48011 - https://github.com/lukejacksonn/servor
 CVE-2021-48011 - https://github.com/lukejacksonn/servor/commit/ec7d824ea6903c0fb97a452045bbb8335198cbab
 CVE-2021-48011 - https://github.com/lukejacksonn/servor/pull/70
@@ -124132,7 +124140,9 @@ CVE-2021-48027 - https://github.com/RotherOSS/otobo/issues/1311
 CVE-2021-48027 - https://github.com/projectdiscovery/nuclei-templates/blob/main/http/vulnerabilities/other/otobo-open-redirect.yaml
 CVE-2021-48028 - https://github.com/pkp/pkp-lib/issues/7575
 CVE-2021-48028 - https://github.com/projectdiscovery/nuclei-templates/blob/main/http/vulnerabilities/pkp-lib-open-redirect.yaml
+CVE-2021-48030 - https://github.com/0xVyper/CVE-2021-48030-PoC
 CVE-2021-48030 - https://www.vulncheck.com/advisories/http-server-spa-1.0.0-through-1.3.0-unauthenticated-path-traversal-via-server-js
+CVE-2021-48031 - https://github.com/418sec/rfc6902-ordered/pull/1
 CVE-2022-0001 - https://www.kb.cert.org/vuls/id/155143
 CVE-2022-0001 - https://www.oracle.com/security-alerts/cpujul2022.html
 CVE-2022-0001 - https://www.vicarius.io/vsociety/posts/cve-2022-0001-detect-specter-vulnerability?prevUrl=wizard
@@ -161762,6 +161772,7 @@ CVE-2023-54396 - https://github.com/pmmp/PocketMine-MP/security/advisories/GHSA-
 CVE-2023-54397 - https://github.com/tornadoweb/tornado/security/advisories/GHSA-qppv-j76h-2rpx
 CVE-2023-54398 - https://cn-sec.com/archives/2182384.html
 CVE-2023-54399 - https://cn-sec.com/archives/1861976.html
+CVE-2023-54399 - https://www.cnblogs.com/pursue-security/p/17704093.html
 CVE-2023-54400 - https://github.com/emadshanab/goby-poc/blob/main/fumengyun%20%20AjaxMethod.ashx%20SQL%20injection.json
 CVE-2023-54400 - https://github.com/projectdiscovery/nuclei-templates/blob/main/http/vulnerabilities/other/fumasoft-sqli.yaml
 CVE-2023-54400 - https://www.vulncheck.com/advisories/fumeng-cloud-sql-injection-via-ajaxmethod-ashx-getempbyname
@@ -184025,6 +184036,7 @@ CVE-2024-8056 - https://wpscan.com/vulnerability/203b8122-f1e5-4e9e-ba83-f5cd59d
 CVE-2024-8067 - https://portal.perforce.com/s/detail/a91PA000001SXEzYAO
 CVE-2024-8071 - https://mattermost.com/security-updates
 CVE-2024-8072 - https://research.jfrog.com/vulnerabilities/mage-ai-terminal-server-infoleak-jfsa-2024-001039574/
+CVE-2024-8073 - https://www.hillstonenet.com.cn/security-notification/2024/08/21/mlzrld-2/
 CVE-2024-8075 - https://github.com/hawkteam404/RnD_Public/blob/main/TOTOLink_AC1200_T8_OsCmdI_BOF.md
 CVE-2024-8076 - https://github.com/hawkteam404/RnD_Public/blob/main/TOTOLink_AC1200_T8_OsCmdI_BOF.md
 CVE-2024-8077 - https://github.com/hawkteam404/RnD_Public/blob/main/TOTOLink_AC1200_T8_OsCmdI_BOF.md
@@ -197139,6 +197151,7 @@ CVE-2025-4733 - https://github.com/CH13hh/tmp_store_cc/blob/main/tt/ta/7.md
 CVE-2025-4734 - https://github.com/2319797429/CVE/issues/1
 CVE-2025-4735 - https://github.com/2319797429/CVE/issues/2
 CVE-2025-4736 - https://github.com/bleakTS/myCVE/issues/4
+CVE-2025-4736 - https://vuldb.com/?ctiid.309038
 CVE-2025-4739 - https://github.com/3169417664/cve/issues/1
 CVE-2025-4740 - https://github.com/BeamCtrl/Airiana/issues/42
 CVE-2025-4740 - https://github.com/BeamCtrl/Airiana/issues/42#issue-3037828880
@@ -212224,6 +212237,8 @@ CVE-2026-1002 - https://github.com/eclipse-vertx/vert.x/pull/5895
 CVE-2026-1002 - https://github.com/vert-x3/vertx-web/issues/2836
 CVE-2026-10020 - https://issues.chromium.org/issues/496565479
 CVE-2026-10022 - https://issues.chromium.org/issues/513289241
+CVE-2026-100226 - https://notcve.org/notcve/NotCVE-2026-0010
+CVE-2026-100226 - https://notcve.org/notcve/NotCVE-2026-0015
 CVE-2026-10023 - https://github.com/getdokan/dokan/pull/3246
 CVE-2026-100230 - https://github.com/deskflow/deskflow/security/advisories
 CVE-2026-100230 - https://github.com/input-leap/input-leap/blob/master/src/lib/inputleap/DropHelper.cpp
@@ -214609,6 +214624,7 @@ CVE-2026-102740 - https://github.com/AsyncHttpClient/async-http-client/security/
 CVE-2026-102743 - https://github.com/appneta/tcpreplay/commit/bea131873c3884f7706a39b4a902d2e3a8a1a5c7
 CVE-2026-102743 - https://github.com/appneta/tcpreplay/security/advisories/GHSA-777w-9599-w8g4
 CVE-2026-102744 - https://github.com/appneta/tcpreplay/commit/bea131873c3884f7706a39b4a902d2e3a8a1a5c7
+CVE-2026-102744 - https://github.com/appneta/tcpreplay/security/advisories/GHSA-m655-53p4-6qm8
 CVE-2026-102745 - https://github.com/appneta/tcpreplay/commit/bea131873c3884f7706a39b4a902d2e3a8a1a5c7
 CVE-2026-102746 - https://github.com/appneta/tcpreplay/commit/bea131873c3884f7706a39b4a902d2e3a8a1a5c7
 CVE-2026-102747 - https://github.com/appneta/tcpreplay/commit/bea131873c3884f7706a39b4a902d2e3a8a1a5c7
@@ -214748,6 +214764,7 @@ CVE-2026-102832 - https://github.com/jupyterlab/jupyterlab/security/advisories/G
 CVE-2026-102834 - https://github.com/bytedeco/javacv/commit/cd1977800b827beadf3c53c4032e57172845e0b4
 CVE-2026-102834 - https://github.com/bytedeco/javacv/releases/tag/1.5.14
 CVE-2026-102834 - https://github.com/bytedeco/javacv/security/advisories/GHSA-rxjv-24xq-76wc
+CVE-2026-102836 - https://github.com/pheditor/pheditor/releases/tag/2.0.9
 CVE-2026-102836 - https://github.com/pheditor/pheditor/security/advisories/GHSA-j2m3-vvw9-gc43
 CVE-2026-102838 - https://github.com/versatica/mediasoup/security/advisories/GHSA-jhm4-v227-4375
 CVE-2026-10284 - https://github.com/devaslanphp/project-management/
@@ -219784,6 +219801,8 @@ CVE-2026-108164 - https://hackmd.io/@leediay/ossn-idor-message-attachment
 CVE-2026-108165 - https://github.com/immich-app/immich
 CVE-2026-108165 - https://github.com/immich-app/immich/blob/db6e11ecc851228aec9c525abb0ee026d1f5055e/server/src/repositories/access.repository.ts#L207-L228
 CVE-2026-108165 - https://github.com/immich-app/immich/blob/db6e11ecc851228aec9c525abb0ee026d1f5055e/server/src/repositories/sync.repository.ts#L662-L722
+CVE-2026-108172 - https://blog.redteam-pentesting.de/2026/docusnap-deserialization/
+CVE-2026-108172 - https://www.redteam-pentesting.de/advisories/rt-sa-2026-002
 CVE-2026-10819 - https://mattermost.com/security-updates
 CVE-2026-10820 - https://wpscan.com/vulnerability/cb7ad514-e0d5-4ff3-803a-918cdc194f39/
 CVE-2026-10821 - https://wpscan.com/vulnerability/2ddd8362-7248-48de-aab9-74c70e7d5dd6/
@@ -222263,6 +222282,7 @@ CVE-2026-110324 - https://github.com/go-gitea/gitea/security/advisories/GHSA-xmf
 CVE-2026-110329 - https://grafana.com/security/security-advisories/cve-2026-110329
 CVE-2026-110337 - https://grafana.com/security/security-advisories/cve-2026-110337
 CVE-2026-110338 - https://grafana.com/security/security-advisories/cve-2026-110338
+CVE-2026-110355 - https://www.rcesecurity.com/advisories/cve-2026-110355/
 CVE-2026-110359 - https://github.com/JNDataRT/Vulns/blob/main/Advisories/2026/1.md
 CVE-2026-110385 - https://github.com/ONLYOFFICE/DocumentServer/blob/master/CHANGELOG.md
 CVE-2026-11039 - https://issues.chromium.org/issues/498204112
@@ -224110,6 +224130,7 @@ CVE-2026-111771 - https://github.com/modelcontextprotocol/typescript-sdk/release
 CVE-2026-111771 - https://github.com/modelcontextprotocol/typescript-sdk/security/advisories/GHSA-rvq5-wwqv-78pq
 CVE-2026-11179 - https://issues.chromium.org/issues/502615170
 CVE-2026-111793 - https://github.com/GISOpenwave/security-advisories-public/blob/main/CAN-2026-2032674.md
+CVE-2026-111796 - https://offsec1337.com/posts/CVE-2026-111796-PoC.html
 CVE-2026-1118 - https://github.com/AriazzzZ/CVE/issues/2
 CVE-2026-11181 - https://issues.chromium.org/issues/502633299
 CVE-2026-11182 - https://issues.chromium.org/issues/502651014
@@ -235715,6 +235736,7 @@ CVE-2026-125423 - https://github.com/go-gitea/gitea/pull/40376
 CVE-2026-125423 - https://github.com/go-gitea/gitea/pull/40383
 CVE-2026-125423 - https://github.com/go-gitea/gitea/releases/tag/v28.4.0
 CVE-2026-125423 - https://github.com/go-gitea/gitea/security/advisories/GHSA-6m4f-m9vc-7946
+CVE-2026-12549 - https://gitlab.gnome.org/GNOME/libsoup/-/work_items/516
 CVE-2026-12554 - https://ciphersecuritylabs.com/papers/rooted-in-trust-breaking-hp-easy-starts-macos-privilege-boundaries/
 CVE-2026-12555 - https://ciphersecuritylabs.com/papers/rooted-in-trust-breaking-hp-easy-starts-macos-privilege-boundaries/
 CVE-2026-12556 - https://ciphersecuritylabs.com/papers/rooted-in-trust-breaking-hp-easy-starts-macos-privilege-boundaries/
@@ -236917,6 +236939,7 @@ CVE-2026-127135 - https://github.com/Alinto/sogo/releases/tag/SOGo-5.12.13
 CVE-2026-127141 - https://github.com/Alinto/sogo/releases/tag/SOGo-5.12.13
 CVE-2026-127142 - https://github.com/chilek/lms/commit/89dd3f75168a99f1a0a3539957d08715bb86ab4f
 CVE-2026-127143 - https://github.com/chilek/lms/commit/89dd3f75168a99f1a0a3539957d08715bb86ab4f
+CVE-2026-127144 - https://github.com/izimobil/django-rest-framework-datatables/security/advisories/GHSA-hv6c-v6mv-rj44
 CVE-2026-127145 - https://github.com/Alinto/sogo/releases/tag/SOGo-5.12.13
 CVE-2026-127151 - https://github.com/canonical/lxd/security/advisories/GHSA-9q32-28xc-rj2v
 CVE-2026-127152 - https://github.com/canonical/lxd/security/advisories/GHSA-v3r3-p5j8-9v5h
@@ -236931,6 +236954,8 @@ CVE-2026-127160 - https://github.com/canonical/lxd/security/advisories/GHSA-4qmm
 CVE-2026-127161 - https://github.com/canonical/lxd/security/advisories/GHSA-3p86-jgmm-hp96
 CVE-2026-127162 - https://github.com/canonical/lxd/security/advisories/GHSA-25w7-6vhq-9xqg
 CVE-2026-127163 - https://github.com/canonical/pylxd/security/advisories/GHSA-3wgp-hmvf-xj8h
+CVE-2026-127164 - https://github.com/canonical/lxd/security/advisories/GHSA-rc2q-6638-4368
+CVE-2026-127165 - https://github.com/canonical/lxd/security/advisories/GHSA-r2g4-9gv4-w6cx
 CVE-2026-127178 - https://github.com/postfixadmin/postfixadmin/releases/tag/postfixadmin-3.3.17
 CVE-2026-127178 - https://github.com/postfixadmin/postfixadmin/releases/tag/v4.0.7
 CVE-2026-127180 - https://github.com/neuvector/neuvector/security/advisories/GHSA-5cw8-qxqw-9j5w
@@ -236975,6 +237000,7 @@ CVE-2026-127281 - https://github.com/liumiya63-arch/CVE/blob/main/ferry-CVE-en-2
 CVE-2026-127282 - https://github.com/yuechuya/sourcecodester-vuln-reports/blob/main/reports/VULN-07-Reflected-XSS-ResetPassword.md
 CVE-2026-127283 - https://github.com/yuechuya/sourcecodester-vuln-reports/blob/main/reports/Food-Ordering-System/VULN-F1-Unauth-File-Upload-RCE.md
 CVE-2026-127284 - https://github.com/yuechuya/sourcecodester-vuln-reports/blob/main/reports/Food-Ordering-System/VULN-F2-Unauth-SQL-Injection.md
+CVE-2026-127285 - https://vuldb.com/vuln/436454/cti
 CVE-2026-127286 - https://github.com/Zackriya-Solutions/meetily/
 CVE-2026-127286 - https://github.com/Zackriya-Solutions/meetily/issues/845
 CVE-2026-12730 - https://www.ibm.com/support/pages/node/7282596
@@ -239707,6 +239733,7 @@ CVE-2026-131906 - https://github.com/leandrocp/mdex/commit/22a0c7b6614f84648e726
 CVE-2026-131906 - https://osv.dev/vulnerability/EEF-CVE-2026-131906
 CVE-2026-131910 - https://cna.erlef.org/cves/CVE-2026-131910.html
 CVE-2026-131910 - https://github.com/inaka/katana-code/commit/812320131345cf32743babfa04a700b31f261a71
+CVE-2026-131910 - https://github.com/inaka/katana-code/issues/116
 CVE-2026-131910 - https://osv.dev/vulnerability/EEF-CVE-2026-131910
 CVE-2026-131914 - https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0048.md
 CVE-2026-131916 - https://github.com/digital-go-jp/genai-web/releases/tag/v1.3.4
@@ -242345,10 +242372,14 @@ CVE-2026-13534 - https://github.com/CherryHQ/cherry-studio/
 CVE-2026-13534 - https://github.com/CherryHQ/cherry-studio/issues/15411
 CVE-2026-13534 - https://github.com/CherryHQ/cherry-studio/pull/15413
 CVE-2026-13535 - https://github.com/ashikmd0507/CVE/tree/main/SQL%20Injection%20via%20GetFileInfo%20Function
+CVE-2026-135357 - https://github.com/canonical/lxd/security/advisories/GHSA-56xc-437p-qrwx
 CVE-2026-13536 - https://github.com/Qq1111111111/CVE/issues/1
+CVE-2026-135362 - https://github.com/canonical/lxd/security/advisories/GHSA-g3v3-3jg9-gxh7
 CVE-2026-135363 - https://github.com/canonical/lxd/security/advisories/GHSA-86fg-v73j-r37j
 CVE-2026-135364 - https://github.com/canonical/lxd/security/advisories/GHSA-9gmg-gmgj-437v
+CVE-2026-135366 - https://github.com/canonical/lxd/security/advisories/GHSA-294g-rpgw-rff8
 CVE-2026-13537 - https://github.com/ashikmd0507/CVE/tree/main/CSRF%20in%20Department%20Deletion%20Endpoint
+CVE-2026-135371 - https://github.com/canonical/lxd/security/advisories/GHSA-56hv-f7cx-cvpm
 CVE-2026-135372 - https://github.com/canonical/lxd/security/advisories/GHSA-2x8c-5pfm-m9pg
 CVE-2026-135373 - https://github.com/canonical/lxd/security/advisories/GHSA-4q9m-c399-26hg
 CVE-2026-135374 - https://github.com/canonical/lxd/security/advisories/GHSA-7rmq-8p53-99m4
@@ -245126,6 +245157,8 @@ CVE-2026-1386 - https://github.com/firecracker-microvm/firecracker/releases/tag/
 CVE-2026-1386 - https://github.com/firecracker-microvm/firecracker/security/advisories/GHSA-36j2-f825-qvgc
 CVE-2026-138600 - https://github.com/PteroCA-Org/pterodactyl-addon/commit/f60dfd089732b8b208b26e310fd5e4dd5fca0c4c
 CVE-2026-138600 - https://github.com/PteroCA-Org/pterodactyl-addon/security/advisories/GHSA-77vh-c4jh-rv29
+CVE-2026-138610 - https://github.com/openequella/openEQUELLA/security/advisories/GHSA-rh4q-96rx-w55f
+CVE-2026-138611 - https://github.com/openequella/openEQUELLA/security/advisories/GHSA-qgp8-696m-hgc4
 CVE-2026-13862 - https://issues.chromium.org/issues/495897416
 CVE-2026-138620 - https://access.redhat.com/security/cve/CVE-2026-138620
 CVE-2026-13864 - https://issues.chromium.org/issues/496399913
@@ -246257,6 +246290,7 @@ CVE-2026-14164 - https://github.com/libarchive/libarchive/issues/3069
 CVE-2026-14164 - https://github.com/libarchive/libarchive/pull/3071
 CVE-2026-141680 - https://issues.chromium.org/issues/586171393
 CVE-2026-141681 - https://issues.chromium.org/issues/584307204
+CVE-2026-141683 - https://issues.chromium.org/issues/589449226
 CVE-2026-141684 - https://issues.chromium.org/issues/584330765
 CVE-2026-141686 - https://issues.chromium.org/issues/562002448
 CVE-2026-141688 - https://issues.chromium.org/issues/584005138
@@ -246268,6 +246302,7 @@ CVE-2026-141693 - https://issues.chromium.org/issues/585625640
 CVE-2026-141695 - https://issues.chromium.org/issues/585625642
 CVE-2026-141696 - https://issues.chromium.org/issues/586878505
 CVE-2026-141697 - https://issues.chromium.org/issues/585625644
+CVE-2026-141698 - https://issues.chromium.org/issues/572139051
 CVE-2026-141699 - https://issues.chromium.org/issues/586169898
 CVE-2026-1417 - https://github.com/enocknt/gpac/commit/f96bd57c3ccdcde4335a0be28cd3e8fe296993de
 CVE-2026-1417 - https://github.com/gpac/gpac/
@@ -246279,14 +246314,17 @@ CVE-2026-141701 - https://issues.chromium.org/issues/584004657
 CVE-2026-141702 - https://issues.chromium.org/issues/587263538
 CVE-2026-141703 - https://issues.chromium.org/issues/580248117
 CVE-2026-141704 - https://issues.chromium.org/issues/577401909
+CVE-2026-141705 - https://issues.chromium.org/issues/589812279
 CVE-2026-141706 - https://issues.chromium.org/issues/586036793
 CVE-2026-141708 - https://issues.chromium.org/issues/589800510
+CVE-2026-141709 - https://issues.chromium.org/issues/589800513
 CVE-2026-141710 - https://issues.chromium.org/issues/586611778
 CVE-2026-141713 - https://issues.chromium.org/issues/577377858
 CVE-2026-141714 - https://issues.chromium.org/issues/574762567
 CVE-2026-141715 - https://issues.chromium.org/issues/574609481
 CVE-2026-141717 - https://issues.chromium.org/issues/580868681
 CVE-2026-141718 - https://issues.chromium.org/issues/562219084
+CVE-2026-141719 - https://issues.chromium.org/issues/589800523
 CVE-2026-141720 - https://issues.chromium.org/issues/578659916
 CVE-2026-141721 - https://issues.chromium.org/issues/579277904
 CVE-2026-141723 - https://issues.chromium.org/issues/584687190
@@ -246324,6 +246362,7 @@ CVE-2026-141759 - https://issues.chromium.org/issues/576811175
 CVE-2026-141760 - https://issues.chromium.org/issues/574605993
 CVE-2026-141761 - https://issues.chromium.org/issues/580866733
 CVE-2026-141762 - https://issues.chromium.org/issues/515272369
+CVE-2026-141764 - https://issues.chromium.org/issues/589817014
 CVE-2026-141765 - https://issues.chromium.org/issues/586391223
 CVE-2026-141766 - https://issues.chromium.org/issues/575007933
 CVE-2026-141767 - https://issues.chromium.org/issues/581085888
@@ -246344,6 +246383,8 @@ CVE-2026-141785 - https://issues.chromium.org/issues/577141997
 CVE-2026-141786 - https://issues.chromium.org/issues/583907056
 CVE-2026-141788 - https://issues.chromium.org/issues/581371635
 CVE-2026-141789 - https://issues.chromium.org/issues/585624821
+CVE-2026-141790 - https://issues.chromium.org/issues/589865719
+CVE-2026-141791 - https://issues.chromium.org/issues/585624823
 CVE-2026-141792 - https://issues.chromium.org/issues/585624824
 CVE-2026-141793 - https://issues.chromium.org/issues/585624825
 CVE-2026-141794 - https://issues.chromium.org/issues/577088251
@@ -246388,6 +246429,7 @@ CVE-2026-141833 - https://issues.chromium.org/issues/582926167
 CVE-2026-141834 - https://issues.chromium.org/issues/576955738
 CVE-2026-141835 - https://issues.chromium.org/issues/574221666
 CVE-2026-141837 - https://issues.chromium.org/issues/584070501
+CVE-2026-141838 - https://issues.chromium.org/issues/589433702
 CVE-2026-141839 - https://issues.chromium.org/issues/589433703
 CVE-2026-14184 - https://wpscan.com/vulnerability/56a5b91b-1e1a-429d-b9e9-a1a107183124/
 CVE-2026-141840 - https://issues.chromium.org/issues/589215592
@@ -246397,21 +246439,25 @@ CVE-2026-141843 - https://issues.chromium.org/issues/583268206
 CVE-2026-141844 - https://issues.chromium.org/issues/577402226
 CVE-2026-141845 - https://issues.chromium.org/issues/584675195
 CVE-2026-141846 - https://issues.chromium.org/issues/581678461
+CVE-2026-141847 - https://issues.chromium.org/issues/589666178
 CVE-2026-141848 - https://issues.chromium.org/issues/571871625
 CVE-2026-141849 - https://issues.chromium.org/issues/574606731
 CVE-2026-14185 - https://wpscan.com/vulnerability/a6839476-95bf-4785-b128-1e3bc8603ddc/
 CVE-2026-141851 - https://issues.chromium.org/issues/572310924
 CVE-2026-141852 - https://issues.chromium.org/issues/582863246
+CVE-2026-141853 - https://issues.chromium.org/issues/577360270
 CVE-2026-141856 - https://issues.chromium.org/issues/568899475
 CVE-2026-141857 - https://issues.chromium.org/issues/567370135
 CVE-2026-141858 - https://issues.chromium.org/issues/575525274
 CVE-2026-141859 - https://issues.chromium.org/issues/573931934
 CVE-2026-141860 - https://issues.chromium.org/issues/584370079
 CVE-2026-141861 - https://issues.chromium.org/issues/583313828
+CVE-2026-141863 - https://issues.chromium.org/issues/586990502
 CVE-2026-141864 - https://issues.chromium.org/issues/580846503
 CVE-2026-141865 - https://issues.chromium.org/issues/582140839
 CVE-2026-141867 - https://issues.chromium.org/issues/587040688
 CVE-2026-141868 - https://issues.chromium.org/issues/584367025
+CVE-2026-141869 - https://issues.chromium.org/issues/589323186
 CVE-2026-14187 - https://wpscan.com/vulnerability/fb006829-e298-4b22-9d62-293a3b917ccd/
 CVE-2026-141871 - https://issues.chromium.org/issues/574217654
 CVE-2026-141874 - https://issues.chromium.org/issues/586246587
@@ -246436,11 +246482,14 @@ CVE-2026-141891 - https://issues.chromium.org/issues/584078810
 CVE-2026-141892 - https://issues.chromium.org/issues/580842459
 CVE-2026-141894 - https://issues.chromium.org/issues/585383394
 CVE-2026-141895 - https://issues.chromium.org/issues/581561827
+CVE-2026-141896 - https://issues.chromium.org/issues/589815780
+CVE-2026-141897 - https://issues.chromium.org/issues/589815781
 CVE-2026-141898 - https://issues.chromium.org/issues/586656231
 CVE-2026-141899 - https://issues.chromium.org/issues/578657256
 CVE-2026-14190 - https://wpscan.com/vulnerability/9b855913-a55e-469d-b3cd-324c31b0d4d8/
 CVE-2026-141900 - https://issues.chromium.org/issues/567129575
 CVE-2026-141902 - https://issues.chromium.org/issues/583479274
+CVE-2026-141903 - https://issues.chromium.org/issues/589815787
 CVE-2026-141904 - https://issues.chromium.org/issues/583926256
 CVE-2026-141905 - https://issues.chromium.org/issues/581561328
 CVE-2026-141906 - https://issues.chromium.org/issues/581367285
@@ -248216,6 +248265,7 @@ CVE-2026-144575 - https://github.com/danielgatis/rembg/blob/v2.0.88/rembg/comman
 CVE-2026-144576 - https://github.com/pdm-project/pdm/blob/2.29.8/src/pdm/models/python.py#L24-L32
 CVE-2026-144576 - https://github.com/pdm-project/pdm/blob/2.29.8/src/pdm/project/core.py#L297-L311
 CVE-2026-144576 - https://github.com/pdm-project/pdm/blob/2.29.8/src/pdm/project/core.py#L342-L345
+CVE-2026-144576 - https://github.com/pdm-project/pdm/security/advisories/GHSA-5cwc-6mr9-96wr
 CVE-2026-144576 - https://github.com/pdm-project/pdm/security/advisories/GHSA-m5f8-qvqh-fw7v
 CVE-2026-144577 - https://github.com/fabricjs/fabric.js/blob/v740/src/canvas/StaticCanvas.ts#L1251-L1276
 CVE-2026-144577 - https://github.com/fabricjs/fabric.js/blob/v740/src/canvas/StaticCanvas.ts#L995-L1025
@@ -249537,6 +249587,7 @@ CVE-2026-14689 - https://github.com/yihaofuweng/cve/issues/70
 CVE-2026-146897 - https://cna.erlef.org/cves/CVE-2026-146897.html
 CVE-2026-146897 - https://github.com/oban-bg/oban_web/security/advisories/GHSA-hfx3-3q4m-rqmw
 CVE-2026-146897 - https://osv.dev/vulnerability/EEF-CVE-2026-146897
+CVE-2026-146899 - https://framagit.org/hubzilla/core/-/work_items/1987
 CVE-2026-14690 - https://github.com/lee945/cve/issues/1
 CVE-2026-14691 - https://github.com/lee945/cve/issues/2
 CVE-2026-14692 - https://github.com/lee945/cve/issues/3
@@ -249676,6 +249727,7 @@ CVE-2026-14748 - https://github.com/AIAnytime/Awesome-MCP-Server/issues/35
 CVE-2026-147482 - https://turingpoint.de/en/advisories/tp-2026-129/
 CVE-2026-147484 - https://github.com/Finsys/dockhand/security/advisories/GHSA-jg6j-7fgr-6jm7
 CVE-2026-147488 - https://github.com/wazuh/wazuh/security/advisories/GHSA-4363-2pr9-r6r4
+CVE-2026-147489 - https://github.com/wazuh/wazuh/security/advisories/GHSA-qprp-g2c6-fqhq
 CVE-2026-14749 - https://github.com/mjperpinosa/stumasy/
 CVE-2026-14749 - https://github.com/mjperpinosa/stumasy/issues/5
 CVE-2026-147490 - https://github.com/wazuh/wazuh/security/advisories/GHSA-p66p-rw6j-5h94
@@ -249687,6 +249739,7 @@ CVE-2026-147498 - https://github.com/openemr/openemr/security/advisories/GHSA-38
 CVE-2026-147499 - https://github.com/wazuh/wazuh/security/advisories/GHSA-h457-3f3g-8f79
 CVE-2026-14750 - https://github.com/mjperpinosa/stumasy/
 CVE-2026-14750 - https://github.com/mjperpinosa/stumasy/issues/6
+CVE-2026-147500 - https://github.com/wazuh/wazuh/security/advisories/GHSA-prv5-356m-qgq3
 CVE-2026-14751 - https://github.com/mjperpinosa/stumasy/
 CVE-2026-14751 - https://github.com/mjperpinosa/stumasy/issues/7
 CVE-2026-147510 - https://github.com/OpenC3/cosmos/security/advisories/GHSA-jwcp-6v9c-cm7r
@@ -249772,6 +249825,7 @@ CVE-2026-147783 - https://cna.erlef.org/cves/CVE-2026-147783.html
 CVE-2026-147783 - https://osv.dev/vulnerability/EEF-CVE-2026-147783
 CVE-2026-147791 - https://codeant.ai/security-research/cve-2026-147791-openl-studio-el-injection-rce
 CVE-2026-147792 - https://codeant.ai/security-research/cve-2026-147792-openl-studio-excel-compare-rce
+CVE-2026-147802 - https://github.com/karanhudia/borg-ui/security/advisories/GHSA-5gq9-m24g-rxw5
 CVE-2026-147803 - https://github.com/isomorphic-git/isomorphic-git/security/advisories/GHSA-7grf-3g4p-h7gv
 CVE-2026-147818 - https://github.com/Anil-matcha/Open-Generative-AI/issues/442
 CVE-2026-14783 - https://github.com/NousResearch/hermes-agent/
@@ -249866,10 +249920,12 @@ CVE-2026-147922 - https://issues.chromium.org/issues/574300655
 CVE-2026-147923 - https://issues.chromium.org/issues/565504496
 CVE-2026-147924 - https://issues.chromium.org/issues/580862454
 CVE-2026-147925 - https://issues.chromium.org/issues/581356023
+CVE-2026-147926 - https://issues.chromium.org/issues/576610811
 CVE-2026-147927 - https://issues.chromium.org/issues/581374467
 CVE-2026-147928 - https://issues.chromium.org/issues/502434308
 CVE-2026-14793 - https://github.com/craftcms/cms/commit/9bd05c91e6a7e6da5e949ec41a31c220c059aa04
 CVE-2026-14793 - https://github.com/craftcms/cms/releases/tag/4.18.1
+CVE-2026-147930 - https://issues.chromium.org/issues/574603822
 CVE-2026-147932 - https://issues.chromium.org/issues/568965704
 CVE-2026-147933 - https://issues.chromium.org/issues/569367111
 CVE-2026-147935 - https://issues.chromium.org/issues/503611990
@@ -249907,6 +249963,8 @@ CVE-2026-147968 - https://issues.chromium.org/issues/562953060
 CVE-2026-147969 - https://issues.chromium.org/issues/575200105
 CVE-2026-14797 - https://github.com/lilukun337/cve/issues/9
 CVE-2026-147971 - https://issues.chromium.org/issues/579591026
+CVE-2026-147972 - https://issues.chromium.org/issues/587250547
+CVE-2026-147975 - https://issues.chromium.org/issues/588381055
 CVE-2026-147976 - https://issues.chromium.org/issues/557480846
 CVE-2026-147977 - https://issues.chromium.org/issues/517151631
 CVE-2026-147978 - https://issues.chromium.org/issues/564958110
@@ -249925,6 +249983,7 @@ CVE-2026-147991 - https://issues.chromium.org/issues/579584997
 CVE-2026-147992 - https://issues.chromium.org/issues/576945136
 CVE-2026-147993 - https://issues.chromium.org/issues/578671631
 CVE-2026-147995 - https://issues.chromium.org/issues/581323820
+CVE-2026-147996 - https://issues.chromium.org/issues/577377329
 CVE-2026-147997 - https://issues.chromium.org/issues/581889083
 CVE-2026-147998 - https://issues.chromium.org/issues/578659400
 CVE-2026-147999 - https://issues.chromium.org/issues/578677832
@@ -249986,6 +250045,7 @@ CVE-2026-148059 - https://issues.chromium.org/issues/580519552
 CVE-2026-148062 - https://issues.chromium.org/issues/574789262
 CVE-2026-148063 - https://issues.chromium.org/issues/577007252
 CVE-2026-148065 - https://issues.chromium.org/issues/580798110
+CVE-2026-148066 - https://issues.chromium.org/issues/574209703
 CVE-2026-148067 - https://issues.chromium.org/issues/577353387
 CVE-2026-148068 - https://issues.chromium.org/issues/575315639
 CVE-2026-148069 - https://issues.chromium.org/issues/579450551
@@ -250012,6 +250072,7 @@ CVE-2026-148093 - https://issues.chromium.org/issues/577371959
 CVE-2026-148094 - https://issues.chromium.org/issues/574592829
 CVE-2026-148095 - https://issues.chromium.org/issues/574639934
 CVE-2026-148096 - https://issues.chromium.org/issues/573265737
+CVE-2026-148097 - https://issues.chromium.org/issues/580863819
 CVE-2026-148098 - https://issues.chromium.org/issues/574906195
 CVE-2026-148099 - https://issues.chromium.org/issues/578051925
 CVE-2026-148100 - https://issues.chromium.org/issues/581367648
@@ -250073,6 +250134,7 @@ CVE-2026-14860 - https://wpscan.com/vulnerability/ea752266-9bff-4c36-91aa-9aca02
 CVE-2026-14861 - https://wpscan.com/vulnerability/4dff3634-4b4f-48e2-a8c9-dda7e2b682fd/
 CVE-2026-14862 - https://wpscan.com/vulnerability/ef1c6fd5-e62c-4951-a0ba-0e61edb1e795/
 CVE-2026-14864 - https://wpscan.com/vulnerability/7222601e-4f2b-4dfb-88aa-692a556f3e86/
+CVE-2026-148665 - https://access.redhat.com/security/cve/CVE-2026-148665
 CVE-2026-148665 - https://gitlab.com/qemu-project/qemu/-/issues/5077
 CVE-2026-148666 - https://vulnerability.circl.lu/vuln/CVE-2026-11363
 CVE-2026-14870 - https://wpscan.com/vulnerability/d574b78c-df04-4dab-bd33-e3a22ff51918/
@@ -250366,6 +250428,7 @@ CVE-2026-150049 - https://github.com/florianholzapfel/express-restify-mongoose/s
 CVE-2026-150083 - https://cna.erlef.org/cves/CVE-2026-150083.html
 CVE-2026-150083 - https://osv.dev/vulnerability/EEF-CVE-2026-150083
 CVE-2026-150090 - https://github.com/eclipse-vertx/vert.x/security/advisories/GHSA-5f7g-7jmq-rxjc
+CVE-2026-150091 - https://github.com/vert-x3/vertx-web/security/advisories/GHSA-hjx5-m97q-8jmf
 CVE-2026-15013 - http://seclists.org/fulldisclosure/2026/Aug/33
 CVE-2026-150131 - https://github.com/glpi-project/glpi/issues/26693
 CVE-2026-150136 - https://github.com/CESNET/libnetconf2/security/advisories/GHSA-cg88-ghgr-h367
@@ -250383,6 +250446,7 @@ CVE-2026-150203 - https://github.com/avo-hq/avo/security/advisories/GHSA-8h9m-cg
 CVE-2026-150204 - https://github.com/iterate-ch/cyberduck/security/advisories/GHSA-77w8-q728-g9r8
 CVE-2026-150205 - https://github.com/tinyhttp/tinyhttp/security/advisories/GHSA-4w89-wgj7-9vpf
 CVE-2026-150208 - https://github.com/NASA-AMMOS/BSL/security/advisories/GHSA-hg49-rcfm-f34g
+CVE-2026-150220 - https://gist.github.com/dotlinux26/a7881fe96da2974b496bfab622c399be
 CVE-2026-150220 - https://gist.github.com/dotlinux26/e2f6352989904eac928fdb27e233bb5b
 CVE-2026-150220 - https://github.com/dotlinux26/pathway-disclosure
 CVE-2026-150243 - https://hackmd.io/@xuannthanh/r1VvtLYCGg
@@ -250446,6 +250510,7 @@ CVE-2026-150440 - https://github.com/PromtEngineer/localGPT-Vision/issues/35
 CVE-2026-150442 - https://github.com/tediousjs/tedious/security/advisories/GHSA-2mw9-3rwf-qwcg
 CVE-2026-150446 - https://github.com/dgtlmoon/changedetection.io/security/advisories/GHSA-c72h-r65p-xp48
 CVE-2026-15045 - https://wpscan.com/vulnerability/fc818fa4-5daa-430f-82da-0c96ec531ca3/
+CVE-2026-150456 - https://github.com/0xki29/microweber-unauth-rce
 CVE-2026-150457 - https://github.com/Zimo-666/cves/tree/main/blackvue-dr590x/01-upload-cgi-config-command-injection
 CVE-2026-150458 - https://github.com/Zimo-666/cves/tree/main/blackvue-k970x-plus/01-gps-cgi-query-string-overflow
 CVE-2026-150459 - https://github.com/TurboGears/tg2/issues/160
@@ -250453,6 +250518,7 @@ CVE-2026-15046 - https://wpscan.com/vulnerability/3d377332-e19e-42fa-9522-3fca23
 CVE-2026-150462 - https://github.com/TitoSantana609/CVEs/tree/main/inventory-management-system-1.0-fetchSelectedUser-sqli
 CVE-2026-150469 - https://github.com/domcabral9/modified-shop-3.3.0-stored-xss-admin-countries
 CVE-2026-15047 - https://wpscan.com/vulnerability/79e830c3-232b-4eff-8cf1-d25c5310984c/
+CVE-2026-150470 - https://github.com/CarolinaMalin/RedScan-Advisory-04-Stored-XSS
 CVE-2026-150471 - https://github.com/domcabral9/modified-shop-3.3.0-sqli-admin-module-export
 CVE-2026-15048 - https://wpscan.com/vulnerability/881d1548-e6c3-4093-ab8c-dc3a9fcccc34/
 CVE-2026-15049 - https://wpscan.com/vulnerability/c32e6a11-98f2-48e8-be64-f0c1966ddc18/
@@ -250473,6 +250539,7 @@ CVE-2026-150606 - https://github.com/nvm-sh/nvm/security/advisories/GHSA-8xc3-5q
 CVE-2026-15061 - https://www.ibm.com/support/pages/node/7283858
 CVE-2026-150612 - https://github.com/jrhateen/advisory/blob/main/Advisory_Xss.md
 CVE-2026-150613 - https://github.com/jrhateen/advisory/blob/main/Advisory_sqli.md
+CVE-2026-150615 - https://github.com/V1r4l3xpl017/security-advisory/blob/main/advisories/2026/modified-ecommerce-v3.3.0-unauth-email-oracle-download/ADVISORY.md
 CVE-2026-150616 - https://drive.google.com/drive/folders/1sZ17gfwSz2sMnhVKPN-H5GIZSXAv8lub?usp=sharing
 CVE-2026-150617 - https://github.com/elunez/eladmin/issues/934
 CVE-2026-150618 - https://github.com/weini587/CVE/issues/2#issue-6489809702
@@ -250492,9 +250559,11 @@ CVE-2026-150638 - https://github.com/dgtlmoon/changedetection.io/security/adviso
 CVE-2026-150639 - https://github.com/glanceapp/glance/security/advisories/GHSA-8gc9-3vgm-hfr8
 CVE-2026-150641 - https://github.com/thevahidal/soul/security/advisories/GHSA-49wm-7rhc-crp7
 CVE-2026-150642 - https://github.com/thevahidal/soul/security/advisories/GHSA-mmcj-6m54-r28g
+CVE-2026-150644 - https://github.com/teamhanko/hanko/security/advisories/GHSA-f69f-xmgp-jr7p
 CVE-2026-150648 - https://github.com/sgl-project/sglang/blob/v1.0.0/python/sglang/srt/disaggregation/mori/conn.py#L105-L109
 CVE-2026-150648 - https://github.com/sgl-project/sglang/blob/v1.0.0/python/sglang/srt/disaggregation/mori/conn.py#L1134-L1164
 CVE-2026-150648 - https://github.com/sgl-project/sglang/blob/v1.0.0/python/sglang/srt/disaggregation/mori/conn.py#L227-L233
+CVE-2026-150648 - https://github.com/sgl-project/sglang/blob/v1.0.0/python/sglang/srt/disaggregation/mori/conn.py#L865-L890
 CVE-2026-150649 - https://www.lasso.security/vulnerability-database/cve-2026-77936
 CVE-2026-15065 - https://www.ibm.com/support/pages/node/7283858
 CVE-2026-150650 - https://codeant.ai/security-research/cve-2026-82489-openimis-reportbro-preview-rce
@@ -250553,6 +250622,7 @@ CVE-2026-150778 - https://github.com/reticlehq/reticle/issues/2512
 CVE-2026-15078 - https://www.ibm.com/support/pages/node/7283858
 CVE-2026-150781 - https://github.com/Sakar1601/College-management-system/issues/8
 CVE-2026-150783 - https://github.com/JamesMason1306/Submit/issues/1
+CVE-2026-150784 - https://github.com/9-karry/Submit/issues/1
 CVE-2026-150787 - https://github.com/Thron3/vuln-reports/blob/main/crsms/01-%E6%9C%AA%E6%8E%88%E6%9D%83SQL%E6%B3%A8%E5%85%A5.md
 CVE-2026-150788 - https://github.com/Thron3/vuln-reports/blob/main/product-expiry/01-%E6%9C%AA%E6%8E%88%E6%9D%83%E4%BB%BB%E6%84%8F%E5%88%A0%E9%99%A4.md
 CVE-2026-150790 - https://github.com/guillaumepotier/validator.js/issues/73
@@ -250589,6 +250659,7 @@ CVE-2026-151104 - https://github.com/Zimo-666/cves/tree/main/fanvil-i16s/01-webs
 CVE-2026-151106 - https://github.com/Zimo-666/cves/tree/main/blackvue-k970x-plus/02-log-cgi-query-string-overflow
 CVE-2026-151107 - https://gist.github.com/elangmp/c6cf6dbf810ef49d8b4eee805c62de33
 CVE-2026-151114 - https://github.com/Usama-Hanif131/CVE-2026-151114
+CVE-2026-151116 - https://github.com/ruanyi101/router-firmware-security-advisories/blob/main/tew-635brm/1.00.1c/TEW635BRM-F1/README.md
 CVE-2026-151143 - https://cna.erlef.org/cves/CVE-2026-151143.html
 CVE-2026-151143 - https://osv.dev/vulnerability/EEF-CVE-2026-151143
 CVE-2026-151147 - https://github.com/fosrl/pangolin/security/advisories/GHSA-q435-g5g9-3j59
@@ -250613,6 +250684,7 @@ CVE-2026-15124 - https://issues.chromium.org/issues/523735038
 CVE-2026-151240 - https://github.com/eosphoros-ai/DB-GPT/issues/3443
 CVE-2026-151242 - https://github.com/eosphoros-ai/DB-GPT/issues/3445
 CVE-2026-151243 - https://github.com/eosphoros-ai/DB-GPT/issues/3446
+CVE-2026-151245 - https://github.com/vllm-project/vllm/pull/68558
 CVE-2026-151246 - https://github.com/razorpay/razorpay-prestashop/issues/135
 CVE-2026-151250 - https://github.com/qwer1230011107/vuldb-reports/blob/main/brpms/04-%E5%AD%98%E5%82%A8XSS-%E5%B1%85%E6%B0%91%E5%A7%93%E5%90%8D.md
 CVE-2026-15126 - https://issues.chromium.org/issues/523748081
@@ -250653,6 +250725,7 @@ CVE-2026-151496 - https://github.com/WWBN/AVideo/security/advisories/GHSA-f9pg-x
 CVE-2026-151498 - https://github.com/WWBN/AVideo/security/advisories/GHSA-rfxc-w8qf-4w7f
 CVE-2026-15150 - https://wpscan.com/vulnerability/01fac9e6-2539-48ba-899a-7c5c338ea92b/
 CVE-2026-15151 - https://wpscan.com/vulnerability/2c28e8b9-4293-4cf4-990d-09727275935b/
+CVE-2026-151512 - https://github.com/axios/axios/security/advisories/GHSA-v49q-r8gq-mv24
 CVE-2026-151513 - https://github.com/axios/axios/security/advisories/GHSA-96x6-9jq2-jqcp
 CVE-2026-151514 - https://github.com/axios/axios/security/advisories/GHSA-rxwm-8xgm-85qq
 CVE-2026-151515 - https://github.com/axios/axios/security/advisories/GHSA-2m9r-3c99-8x45
@@ -250668,6 +250741,7 @@ CVE-2026-15153 - https://wpscan.com/vulnerability/0f678ab4-ec62-48a9-88c8-def322
 CVE-2026-151531 - https://github.com/pnpm/pnpm/security/advisories/GHSA-vhr2-359g-qgjm
 CVE-2026-151533 - https://github.com/nezhahq/nezha/security/advisories/GHSA-rx7f-phgv-7w2g
 CVE-2026-151540 - https://github.com/Yxuan18/vul/tree/main/2026/dlink-r15-hnap-login-dos
+CVE-2026-151557 - https://vuldb.com/cve/CVE-2026-151557
 CVE-2026-151559 - https://github.com/Evil-Squirt1e/security-advisories/blob/main/allsky-convertjson-quoteit-cmdi/README.md
 CVE-2026-151568 - https://github.com/limou89/vul/blob/main/D-Link_DIR-505L_A1_HNAP1_Unauthenticated_Administrative_Actions.md
 CVE-2026-15157 - https://github.com/nodejs/undici/security/advisories/GHSA-m8rv-5g2x-5cg5
@@ -250683,6 +250757,7 @@ CVE-2026-15165 - https://gitlab.com/wireshark/wireshark/-/work_items/21390
 CVE-2026-15166 - https://gitlab.com/wireshark/wireshark/-/work_items/21391
 CVE-2026-15167 - https://gitlab.com/wireshark/wireshark/-/work_items/21352
 CVE-2026-15168 - https://gitlab.com/wireshark/wireshark/-/work_items/21361
+CVE-2026-151683 - https://github.com/eclipse-ditto/ditto/security/advisories/GHSA-hx7x-932h-mq5h
 CVE-2026-151685 - https://github.com/eclipse-ditto/ditto/security/advisories/GHSA-822q-9r9r-ppgj
 CVE-2026-15169 - https://gitlab.com/wireshark/wireshark/-/work_items/21398
 CVE-2026-1517 - https://github.com/iomad/iomad/
@@ -250716,6 +250791,7 @@ CVE-2026-15187 - https://github.com/enquirer/enquirer/issues/487#issuecomment-46
 CVE-2026-151872 - https://www.wolfssl.com/docs/security-vulnerabilities/
 CVE-2026-15188 - https://github.com/manjurulhoque/django-job-portal/
 CVE-2026-15188 - https://github.com/manjurulhoque/django-job-portal/issues/91
+CVE-2026-151883 - https://github.com/BaaRai/ARTEX/security/advisories/GHSA-hcmg-76vw-8c4v
 CVE-2026-151887 - https://github.com/BaaRai/ARTEX/security/advisories/GHSA-fc36-5837-j6f6
 CVE-2026-151889 - https://github.com/BaaRai/ARTEX/security/advisories/GHSA-32qv-pp5x-ffmq
 CVE-2026-15189 - https://github.com/aerostackdev/aerostack-mcp/
@@ -250734,6 +250810,7 @@ CVE-2026-151902 - https://github.com/countbot-ai/CountBot/commit/26e680d90dd50a1
 CVE-2026-151902 - https://github.com/countbot-ai/CountBot/issues/158
 CVE-2026-151905 - https://github.com/tsaijamey/frago/issues/156
 CVE-2026-151906 - https://github.com/BaaRai/ARTEX/security/advisories/GHSA-8wjf-3f36-xq25
+CVE-2026-151908 - https://github.com/BaaRai/ARTEX/security/advisories/GHSA-g68q-fv54-w5x3
 CVE-2026-151909 - https://github.com/BaaRai/ARTEX/security/advisories/GHSA-cqpr-fpqr-3c8m
 CVE-2026-15191 - https://github.com/mettle/sendportal/
 CVE-2026-15191 - https://github.com/mettle/sendportal/issues/339
@@ -250974,6 +251051,7 @@ CVE-2026-153210 - https://issues.chromium.org/issues/577332498
 CVE-2026-153245 - https://issues.chromium.org/issues/584271198
 CVE-2026-15326 - https://github.com/halo-dev/halo/
 CVE-2026-15326 - https://github.com/halo-dev/halo/issues/10062
+CVE-2026-153270 - https://issues.chromium.org/issues/589666181
 CVE-2026-153276 - https://issues.chromium.org/issues/586987942
 CVE-2026-15329 - https://github.com/zhayujie/CowAgent/
 CVE-2026-15329 - https://github.com/zhayujie/CowAgent/issues/2871
@@ -251257,6 +251335,7 @@ CVE-2026-15512 - https://github.com/sombra0316/CVE-2026/blob/main/pig-mesh/SSIT.
 CVE-2026-15512 - https://vuldb.com/submit/847500
 CVE-2026-15513 - https://github.com/0xcc12138/wavlink-nu516u1-csrf-command-injection-
 CVE-2026-155137 - https://github.com/eclipse-ditto/ditto/security/advisories/GHSA-f6pv-ffww-85hw
+CVE-2026-155143 - https://github.com/SigNoz/signoz/security/advisories/GHSA-f942-xx3j-q8vj
 CVE-2026-155144 - https://github.com/SigNoz/signoz/security/advisories/GHSA-6h9w-5w6x-28w4
 CVE-2026-15515 - https://github.com/subsubsub1231/qmukiller
 CVE-2026-155155 - https://github.com/ffalt/pdf.js-extract/security/advisories/GHSA-gj2j-338h-gm2h
@@ -251266,6 +251345,7 @@ CVE-2026-15516 - https://github.com/trustbigcat/CVE/
 CVE-2026-155164 - https://github.com/KnifeLemon/Filee/security/advisories/GHSA-q3g2-h838-2fgj
 CVE-2026-155165 - https://github.com/baynezy/Html2Markdown/security/advisories/GHSA-98hj-hxm2-gpx6
 CVE-2026-15517 - https://github.com/weini587/CVE/issues/1
+CVE-2026-155172 - https://github.com/coaidev/coai/issues/418
 CVE-2026-155173 - https://github.com/coaidev/coai/issues/416
 CVE-2026-155174 - https://github.com/kuaifan/dootask/issues/307
 CVE-2026-155178 - https://github.com/yikesoftware/DrayTek_Vigor2960_Security_Analysis/tree/main/cases/DRV2960-0026-authenticated-app-guest-export-heap-overflow
@@ -251285,6 +251365,7 @@ CVE-2026-15520 - https://github.com/LibreDWG/libredwg/releases/tag/0.14.8396
 CVE-2026-15520 - https://github.com/advisories/GHSA-qg2f-8389-w95j
 CVE-2026-155202 - https://github.com/RT-Thread/rt-thread/issues/12118
 CVE-2026-155204 - https://github.com/RT-Thread/rt-thread/issues/12117
+CVE-2026-155206 - https://github.com/RT-Thread/rt-thread/issues/12115
 CVE-2026-155207 - https://devolutions.net/security/advisories/DEVO-2026-0056/
 CVE-2026-155208 - https://devolutions.net/security/advisories/DEVO-2026-0056/
 CVE-2026-155209 - https://devolutions.net/security/advisories/DEVO-2026-0056/
@@ -251297,6 +251378,7 @@ CVE-2026-155214 - https://github.com/deepseek-ai/deepseek-harness/discussions/14
 CVE-2026-155216 - https://github.com/bcyyh/Submit/issues/2
 CVE-2026-155217 - https://github.com/vuln-1/vuln/blob/main/Tenda/HG10_HG9_V3.3.0-250113/report-1.md
 CVE-2026-155218 - https://github.com/vuln-1/vuln/blob/main/Tenda/V12_V56.1.1.11/report-1.md
+CVE-2026-155219 - https://github.com/vuln-1/vuln/blob/main/Linksys/MX6200_V1.0.14.216738/report-1.md
 CVE-2026-15522 - https://github.com/tugcantopaloglu/godot-mcp/
 CVE-2026-15522 - https://github.com/tugcantopaloglu/godot-mcp/commit/eb63add552aa4bd9205395cf91b40654654a3cf2
 CVE-2026-15522 - https://github.com/tugcantopaloglu/godot-mcp/issues/9
@@ -251377,6 +251459,7 @@ CVE-2026-15559 - https://github.com/sl1der-fr0g/Findings/issues/3
 CVE-2026-155593 - https://codeant.ai/security-research/ghsa-g8gm-547r-665m
 CVE-2026-155640 - https://github.com/Traewelling/traewelling/security/advisories/GHSA-cg83-58w8-4h3w
 CVE-2026-155641 - https://github.com/Traewelling/traewelling/security/advisories/GHSA-2p68-m53h-h4r8
+CVE-2026-155642 - https://github.com/Traewelling/traewelling/security/advisories/GHSA-qh96-mjvr-3cr5
 CVE-2026-155644 - https://github.com/gggeek/phpxmlrpc/security/advisories/GHSA-x998-89h6-6r5h
 CVE-2026-155645 - https://github.com/gggeek/phpxmlrpc/security/advisories/GHSA-6mvh-rhx6-3rpp
 CVE-2026-155646 - https://github.com/gggeek/phpxmlrpc/security/advisories/GHSA-gqqp-mf34-7q4g
@@ -251387,6 +251470,8 @@ CVE-2026-155658 - https://github.com/Worklenz/worklenz/security/advisories/GHSA-
 CVE-2026-155659 - https://github.com/yourselfhosted/slash/issues/506
 CVE-2026-155661 - https://github.com/netease-youdao/LobsterAI/issues/2795
 CVE-2026-155662 - https://github.com/netease-youdao/LobsterAI/issues/2796
+CVE-2026-155664 - https://github.com/iflytek/astron-rpa/issues/888
+CVE-2026-155665 - https://github.com/AsyncFuncAI/deepwiki-open/issues/602
 CVE-2026-155668 - https://github.com/fosrl/pangolin/security/advisories/GHSA-8545-x36p-gq22
 CVE-2026-155676 - https://github.com/MemPalace/mempalace/security/advisories/GHSA-q7rp-3gf7-6524
 CVE-2026-155698 - https://jira.xwiki.org/browse/BLOG-255
@@ -251412,6 +251497,7 @@ CVE-2026-155890 - https://github.com/venomous-maker/Grav/issues/7
 CVE-2026-155891 - https://github.com/venomous-maker/Grav/issues/5
 CVE-2026-155892 - https://github.com/venomous-maker/Grav/issues/4
 CVE-2026-155893 - https://github.com/venomous-maker/Grav/issues/6
+CVE-2026-155894 - https://github.com/venomous-maker/Grav/issues/8
 CVE-2026-155895 - https://github.com/venomous-maker/Grav/issues/13
 CVE-2026-155896 - https://github.com/venomous-maker/Grav/issues/11
 CVE-2026-155897 - https://github.com/venomous-maker/Grav/issues/10
@@ -251654,6 +251740,7 @@ CVE-2026-156555 - https://github.com/WGDashboard/WGDashboard/security/advisories
 CVE-2026-156557 - https://github.com/WGDashboard/WGDashboard/security/advisories/GHSA-7jwf-h7h3-r2mw
 CVE-2026-156562 - https://github.com/redis/redis/issues/15385
 CVE-2026-156567 - https://github.com/moyangzhan/langchain4j-aideepin/security/advisories/GHSA-37vf-4wcr-pfjx
+CVE-2026-156581 - https://hackmd.io/4EsG11U6RaSRQ78oIWnIsQ
 CVE-2026-156583 - https://hackmd.io/RatEQrZ3RNixYRpp8OwNfQ
 CVE-2026-156584 - https://hackmd.io/gHDvo4JITzubiwHsBoi5Ng
 CVE-2026-156585 - https://hackmd.io/T3eIDWLCRVyXH03fuUpDsw
@@ -251665,6 +251752,7 @@ CVE-2026-156598 - https://github.com/Elias-Black/Landing-CMS/issues/12
 CVE-2026-156603 - https://hackmd.io/QLNWEETwQWun-jwpAey-4A
 CVE-2026-156604 - https://hackmd.io/be1b71HYTPq_BGs25Wm7tw
 CVE-2026-156605 - https://hackmd.io/3KIqxxewQSeF9JNKjOlxRg
+CVE-2026-156606 - https://hackmd.io/Kp7jTRWsQYGXFadZmjCdRQ
 CVE-2026-156610 - https://fluidattacks.com/advisories/space
 CVE-2026-156610 - https://soldevelo.atlassian.net/wiki/spaces/WA/pages/7127007233/1.6.10+-+Release+notes+23-11-2026
 CVE-2026-156616 - https://github.com/Yxuan18/vul/tree/main/2026/6SoftCRM/docs/C-4-unauthenticated-file-upload.md
@@ -251760,10 +251848,12 @@ CVE-2026-157166 - https://github.com/flytrya/cve/issues/1
 CVE-2026-157173 - https://github.com/b1uerry/cves/blob/main/Draytek/Vigor2960/details.md
 CVE-2026-15718 - https://bugzilla.mozilla.org/show_bug.cgi?id=2045443
 CVE-2026-15720 - https://github.com/open5gs/open5gs/security/advisories/GHSA-f4mx-3x6p-cfwp
+CVE-2026-157254 - https://github.com/projecthorus/horusdemodlib/issues/403
 CVE-2026-157256 - https://access.redhat.com/security/cve/CVE-2026-157256
 CVE-2026-157256 - https://gitlab.com/qemu-project/qemu/-/issues/4889
 CVE-2026-157267 - https://github.com/rconfig/rconfig/security/advisories/GHSA-gjc6-7w54-72r2
 CVE-2026-157268 - https://github.com/rconfig/rconfig/security/advisories/GHSA-97fw-9hq8-gp54
+CVE-2026-157269 - https://github.com/rconfig/rconfig/security/advisories/GHSA-q698-hj7x-pv3w
 CVE-2026-157272 - https://github.com/cms-sw/cmssw/issues/52093
 CVE-2026-157273 - https://github.com/cms-sw/cmssw/issues/52095
 CVE-2026-157275 - https://github.com/doobidoo/mcp-memory-service/commit/abfadad4e8da99ed83afb61cf28426cd68d40a76
@@ -251781,8 +251871,10 @@ CVE-2026-157311 - https://johnjean.io/advisories/proxmox-ve-hypervisor-takeover-
 CVE-2026-157312 - https://johnjean.io/advisories/proxmox-ve-hypervisor-takeover-from-console/
 CVE-2026-157313 - https://johnjean.io/advisories/proxmox-ve-hypervisor-takeover-from-console/
 CVE-2026-157314 - https://github.com/leemonade/leemons/issues/754
+CVE-2026-157315 - https://github.com/leemonade/leemons/issues/755
 CVE-2026-15732 - https://github.com/Stuub/WGDashboard-v4.3.2-Full-Read-SSRF-via-Webhooks-PoC
 CVE-2026-15732 - https://github.com/WGDashboard/WGDashboard
+CVE-2026-157324 - https://github.com/vda-linux/busybox_mirror/issues/70
 CVE-2026-157325 - https://github.com/vda-linux/busybox_mirror/issues/69
 CVE-2026-15733 - https://github.com/Stuub/WGDashboard-v4.3.2-OS-Command-Injection-to-Root-RCE-PoC
 CVE-2026-15733 - https://github.com/WGDashboard/WGDashboard
@@ -251831,6 +251923,7 @@ CVE-2026-157915 - https://github.com/ikaros-dev/ikaros/security/advisories/GHSA-
 CVE-2026-15792 - https://github.com/moby/buildkit/security/advisories/GHSA-qx3x-mv6r-52p6
 CVE-2026-15793 - https://github.com/moby/buildkit/security/advisories/GHSA-hw3h-2gp9-cxpv
 CVE-2026-157961 - https://cbev0x.github.io/personal/research/2026/12/21/MSI_Center_EoP.html
+CVE-2026-157999 - https://github.com/fabric-testbed/AMHandlers/security/advisories/GHSA-29qx-3cjq-jm47
 CVE-2026-1580 - https://github.com/kubernetes/kubernetes/issues/136677
 CVE-2026-15806 - https://cert-portal.siemens.com/productcert/html/ssa-457936.html
 CVE-2026-15806 - https://github.com/python/cpython/commit/641be42bb07921ba0f8bffe228b1dc706b092ef6
@@ -251863,6 +251956,7 @@ CVE-2026-158227 - https://github.com/google/agentmesh/security/advisories/GHSA-g
 CVE-2026-158229 - https://github.com/google/agentmesh/security/advisories/GHSA-gwq9-733j-cg85
 CVE-2026-158230 - https://github.com/google/agentmesh/security/advisories/GHSA-gwq9-733j-cg85
 CVE-2026-158235 - https://gist.github.com/jm7041759-jpg/bec9c3585f5cf0962c69473aa28b703b
+CVE-2026-158240 - https://github.com/bpatrik/pigallery2/security/advisories/GHSA-gwh7-f754-6f7m
 CVE-2026-158241 - https://github.com/alerta/alerta/security/advisories/GHSA-359x-2985-9wrq
 CVE-2026-158242 - https://github.com/davidmoreno/onion/issues/317
 CVE-2026-158252 - https://github.com/weblyzard/inscriptis/security/advisories/GHSA-r62v-qrhw-5pr2
@@ -251950,6 +252044,7 @@ CVE-2026-158988 - https://github.com/requarks/wiki/security/advisories/GHSA-p7g3
 CVE-2026-158989 - https://github.com/LibreDWG/libredwg/security/advisories/GHSA-c5qq-r34g-qgpc
 CVE-2026-158989 - https://github.com/LibreDWG/libredwg/security/advisories/GHSA-vj62-wp5x-vw7v
 CVE-2026-158991 - https://github.com/jez500/pricebuddy/security/advisories/GHSA-c8hc-gpm6-fx5g
+CVE-2026-159003 - https://github.com/louislam/uptime-kuma/security/advisories/GHSA-v2p3-6f5h-6hhf
 CVE-2026-15901 - https://issues.chromium.org/issues/533446300
 CVE-2026-15903 - https://issues.chromium.org/issues/531503216
 CVE-2026-15904 - https://issues.chromium.org/issues/532925350
@@ -251997,6 +252092,10 @@ CVE-2026-159285 - https://gist.github.com/sqx1950059869-star/cefa81c641d023ec12c
 CVE-2026-159285 - https://github.com/Canner/WrenAI/security
 CVE-2026-159286 - https://gist.github.com/sqx1950059869-star/fde3f63d4c1e11ebccc903fc6fb2995e
 CVE-2026-159286 - https://github.com/Canner/WrenAI/security
+CVE-2026-159291 - https://github.com/Xuan-crane/IoT-CVE-Records/tree/main/D-Link/42-d-link-dir-be3602-auth-bypass-uhttpd-ubus
+CVE-2026-159292 - https://github.com/Xuan-crane/IoT-CVE-Records/tree/main/D-Link/48-d-link-dir-be3602-xss-setarea
+CVE-2026-159293 - https://github.com/Xuan-crane/IoT-CVE-Records/tree/main/D-Link/49-d-link-dir-be3602-xss-wificountry
+CVE-2026-159294 - https://github.com/Xuan-crane/IoT-CVE-Records/tree/main/D-Link/51-d-link-dir-1260-xss-blockedcgi
 CVE-2026-159296 - https://github.com/Xuan-crane/IoT-CVE-Records/tree/main/Linksys/80-linksys-mr7350-dos-maxconn42
 CVE-2026-1593 - https://github.com/yyzq-wsx/for_cve/issues/3
 CVE-2026-15930 - https://wpscan.com/vulnerability/e46948f1-0e06-4e76-8fc8-df661eb786a5/
@@ -252004,19 +252103,34 @@ CVE-2026-15931 - https://wpscan.com/vulnerability/30779ecc-779c-4e7c-9e8b-278ddf
 CVE-2026-15932 - https://wpscan.com/vulnerability/d03887a5-1a0e-4097-8dfa-7899aae8a6d5/
 CVE-2026-159331 - https://github.com/securo-finance/securo/issues/1173
 CVE-2026-159333 - https://github.com/bluewave-labs/Checkmate/issues/4215
+CVE-2026-159334 - https://github.com/HarnessRouter/harnessrouter/security/advisories/GHSA-r37g-f5m3-523c
+CVE-2026-159335 - https://github.com/Anil-matcha/Open-Generative-AI/issues/447
 CVE-2026-159336 - https://github.com/Kr1smi1e/submit/issues/22
 CVE-2026-159337 - https://github.com/Kr1smi1e/submit/issues/22
 CVE-2026-159338 - https://github.com/Kr1smi1e/submit/issues/24
 CVE-2026-159341 - https://github.com/PENTAMIS/MIS-Final-Project/issues/1
+CVE-2026-159342 - https://github.com/PENTAMIS/MIS-Final-Project/issues/4
+CVE-2026-159343 - https://github.com/PENTAMIS/MIS-Final-Project/issues/8
+CVE-2026-159344 - https://github.com/PENTAMIS/MIS-Final-Project/issues/5
 CVE-2026-159350 - https://github.com/imagecms/ImageCMS/issues/112
+CVE-2026-159352 - https://github.com/biniamf/pocs/tree/main/gdal-netcdf-ncdfget1dvar-heapbof
 CVE-2026-159354 - https://github.com/gpac/gpac/issues/4138
+CVE-2026-159356 - https://github.com/libsndfile/libsndfile/issues/1242
+CVE-2026-159356 - https://github.com/libsndfile/libsndfile/pull/1246
+CVE-2026-159357 - https://github.com/ExpressLRS/ExpressLRS-Configurator/issues/823
+CVE-2026-159358 - https://github.com/ExpressLRS/ExpressLRS-Configurator/issues/824
 CVE-2026-15939 - https://wpscan.com/vulnerability/307a3033-ca65-4c3a-9a08-dd4a6f7dacea/
 CVE-2026-1594 - https://github.com/yyzq-wsx/for_cve/issues/2
+CVE-2026-159416 - https://github.com/dchester/jsonpath/issues/205
 CVE-2026-159421 - https://github.com/convex/convex-auth/security/advisories/GHSA-hmvv-g278-4x95
 CVE-2026-159431 - https://github.com/izhaorui/Zr.Admin.NET/security/advisories/GHSA-f4f5-5j5f-hqjw
+CVE-2026-159432 - https://github.com/izhaorui/Zr.Admin.NET/security/advisories/GHSA-r433-q5pp-vpf5
+CVE-2026-159435 - https://github.com/rconfig/rconfig/security/advisories/GHSA-r6q8-pr9g-fqc7
+CVE-2026-159437 - https://github.com/rconfig/rconfig/security/advisories/GHSA-rv9x-hc5v-pqj6
 CVE-2026-159443 - https://cwasecurity.com/research/facilemanager-ghsa-5qxh-hgqp-268p/
 CVE-2026-159443 - https://github.com/facileManager/facileManager/security/advisories/GHSA-5qxh-hgqp-268p
 CVE-2026-159444 - https://cwasecurity.com/research/platypush-ghsa-xrj5-87ch-4xjm/
+CVE-2026-159444 - https://github.com/blacklight/platypush/security/advisories/GHSA-xrj5-87ch-4xjm
 CVE-2026-159445 - https://sqlite.org/bugs/forumpost/47c6d4fc70
 CVE-2026-159446 - https://sqlite.org/bugs/forumpost/87a0a690d2
 CVE-2026-159447 - https://sqlite.org/bugs/forumpost/30ab9d94b4
@@ -252042,15 +252156,29 @@ CVE-2026-159502 - https://sqlite.org/bugs/forumpost/4be583383b
 CVE-2026-159503 - https://sqlite.org/bugs/forumpost/368e249e56
 CVE-2026-159504 - https://sqlite.org/bugs/forumpost/af308aeff6
 CVE-2026-159505 - https://github.com/teableio/teable/security/advisories/GHSA-q969-q3gr-6qjr
+CVE-2026-159542 - https://github.com/Xuan-crane/IoT-CVE-Records/tree/main/D-Link/54-d-link-dir-1260-infoleak-autoconfjs
+CVE-2026-159555 - https://github.com/argoproj/argo-workflows/security/advisories/GHSA-4xv9-fx75-9f9h
+CVE-2026-159556 - https://github.com/argoproj/argo-workflows/security/advisories/GHSA-rx8h-w2m5-r49r
 CVE-2026-159560 - https://github.com/argoproj/argo-workflows/security/advisories/GHSA-m3m4-54f5-4wj2
+CVE-2026-159561 - https://github.com/argoproj/argo-workflows/security/advisories/GHSA-hhfc-p593-43hf
+CVE-2026-159564 - https://github.com/argoproj/argo-cd/security/advisories/GHSA-43vj-mr2c-f2gw
 CVE-2026-15957 - https://github.com/awslabs/aws-sdk-rust/releases/tag/release-2026-06-02
 CVE-2026-15957 - https://github.com/smithy-lang/smithy-rs/security/advisories/GHSA-4f2p-7j38-4xrg
 CVE-2026-15958 - https://wpscan.com/vulnerability/e424157e-b79f-4000-8dcc-51413581fdec/
+CVE-2026-159583 - https://github.com/PrivateBin/PrivateBin/security/advisories/GHSA-6vvp-q86m-cp8q
 CVE-2026-1596 - https://github.com/QIU-DIE/CVE/issues/48
+CVE-2026-159640 - https://github.com/Dokploy/dokploy/commit/0c424ec35de5570cce692a25cd08dd3cab7dec29
+CVE-2026-159640 - https://github.com/Dokploy/dokploy/security/advisories/GHSA-6hx3-6r7f-pw6w
+CVE-2026-159640 - https://github.com/Dokploy/dokploy/security/advisories/GHSA-phrr-h3mm-9vp6
+CVE-2026-159651 - https://news.ycombinator.com/item?id=51041924
+CVE-2026-159651 - https://www.pruva.dev/reproductions/REPRO-2026-00464
 CVE-2026-159686 - https://bugzilla.redhat.com/show_bug.cgi?id=2606303
 CVE-2026-15969 - https://github.com/sgl-project/sglang/security/advisories/GHSA-2wvm-gjg7-5jfm
+CVE-2026-159698 - https://github.com/tastyigniter/TastyIgniter/security/advisories/GHSA-w68m-m662-p93q
+CVE-2026-159699 - https://github.com/tastyigniter/TastyIgniter/security/advisories/GHSA-2fgv-f9m9-c47p
 CVE-2026-1597 - https://github.com/4m3rr0r/PoCVulDb/issues/11
 CVE-2026-1597 - https://www.youtube.com/watch?v=KSducixS3pk
+CVE-2026-159700 - https://github.com/tastyigniter/TastyIgniter/security/advisories/GHSA-w28g-2xc8-2wgg
 CVE-2026-15971 - https://github.com/sgl-project/sglang/security/advisories/GHSA-h6rf-77vv-9mvj
 CVE-2026-15973 - https://fluidattacks.com/es/advisories/backstreet
 CVE-2026-15973 - https://github.com/LimeSurvey/LimeSurvey
@@ -252079,10 +252207,12 @@ CVE-2026-16008 - https://github.com/sagold/json-schema-library/releases/tag/v11.
 CVE-2026-16009 - https://github.com/ltranquility/submit_vuln/issues/8
 CVE-2026-1601 - https://github.com/xyh4ck/iot_poc/blob/main/TOTOLINK/A7000R/03_RCE_setUploadUserData_RCE.md
 CVE-2026-1601 - https://github.com/xyh4ck/iot_poc/blob/main/TOTOLINK/A7000R/03_RCE_setUploadUserData_RCE.md#poc
+CVE-2026-160127 - https://hackmd.io/@hieuPenguinnn/wvp-gb28181-userapikey-add-missing-authz-privilege-escalation
 CVE-2026-16013 - https://github.com/liftoff-sr/CIPster/
 CVE-2026-16013 - https://github.com/liftoff-sr/CIPster/commit/886a4d090e1c5b0475f0b1c2fe0606a8f0d6a519
 CVE-2026-16013 - https://github.com/liftoff-sr/CIPster/issues/53
 CVE-2026-16013 - https://github.com/user-attachments/files/28926450/POC.zip
+CVE-2026-160131 - https://gist.github.com/VanyaCherneha/66e906dcbfd15e8b9ada615a20f0e583#file-writeup-smenikdov-libreoffice-convert-md
 CVE-2026-16015 - https://github.com/poco-ai/poco-claw/
 CVE-2026-16015 - https://github.com/poco-ai/poco-claw/commit/67fcc88505c57f77d3fcf04eb5b89425b10cbf48
 CVE-2026-16015 - https://github.com/poco-ai/poco-claw/issues/136
@@ -260662,6 +260792,7 @@ CVE-2026-27980 - https://github.com/vercel/next.js/commit/39eb8e0ac498b48855a043
 CVE-2026-27980 - https://github.com/vercel/next.js/releases/tag/v16.1.7
 CVE-2026-27980 - https://github.com/vercel/next.js/security/advisories/GHSA-3x4c-7xq6-9pq8
 CVE-2026-27981 - https://github.com/sysadminsmedia/homebox/security/advisories/GHSA-j86g-v96v-jpp3
+CVE-2026-28021 - https://patchstack.com/database/Wordpress/Theme/craftis/vulnerability/wordpress-craftis-theme-1-2-8-local-file-inclusion-vulnerability?_s_id=cve
 CVE-2026-2806 - https://bugzilla.mozilla.org/show_bug.cgi?id=2006199
 CVE-2026-2811 - https://wpscan.com/vulnerability/48250628-9b81-4bef-b623-356ceca01215/
 CVE-2026-28129 - https://patchstack.com/database/Wordpress/Theme/little-birdies/vulnerability/wordpress-little-birdies-theme-1-3-16-local-file-inclusion-vulnerability?_s_id=cve
@@ -274409,7 +274540,10 @@ CVE-2026-4509 - https://github.com/zzj-create/cvetest/blob/main/VULN-04_DANGEROU
 CVE-2026-45090 - https://github.com/hahwul/dalfox/releases/tag/v2.13.0
 CVE-2026-45090 - https://github.com/hahwul/dalfox/security/advisories/GHSA-2g4x-fq3j-cgq4
 CVE-2026-45091 - https://github.com/davidalmeidac/sealed-env/security/advisories/GHSA-x3r2-fj3r-g5mv
+CVE-2026-45092 - https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-mvxp-mfh8-hhv5
+CVE-2026-45093 - https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-3733-fqj8-39fx
 CVE-2026-45094 - https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-rg6h-2jch-hwjx
+CVE-2026-45095 - https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-r4gh-qh7w-jxqf
 CVE-2026-45096 - https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-j2w9-582m-j57r
 CVE-2026-45097 - https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-93m4-rx65-p7rj
 CVE-2026-45098 - https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-cjpr-432c-5266
@@ -288507,6 +288641,7 @@ CVE-2026-58000 - https://github.com/openwrt/luci/security/advisories/GHSA-pm9w-5
 CVE-2026-58001 - https://github.com/WWBN/AVideo/security/advisories/GHSA-7mqw-mqc3-ffjw
 CVE-2026-58002 - https://github.com/WWBN/AVideo/security/advisories/GHSA-rg7g-cgjq-4wx8
 CVE-2026-58003 - https://github.com/WWBN/AVideo/security/advisories/GHSA-q8cg-7x7q-c4g2
+CVE-2026-58014 - https://gitlab.gnome.org/GNOME/glib/-/issues/3930
 CVE-2026-5802 - https://github.com/BruceJqs/public_exp/issues/2
 CVE-2026-5802 - https://github.com/idachev/mcp-javadc/
 CVE-2026-5802 - https://github.com/idachev/mcp-javadc/issues/7
@@ -293526,6 +293661,7 @@ CVE-2026-63012 - https://github.com/baserproject/basercms/commit/464227b87707040
 CVE-2026-63012 - https://github.com/baserproject/basercms/releases/tag/5.3.0
 CVE-2026-63012 - https://github.com/baserproject/basercms/security/advisories/GHSA-wgvx-x5g3-9v29
 CVE-2026-63013 - https://github.com/NationalSecurityAgency/skills-service/security/advisories/GHSA-67x3-r85f-822r
+CVE-2026-63014 - https://github.com/NationalSecurityAgency/skills-service/security/advisories/GHSA-p527-vjfp-c43p
 CVE-2026-63017 - https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-307-01.json
 CVE-2026-6302 - https://issues.chromium.org/issues/495477995
 CVE-2026-63021 - https://github.com/go-gitea/gitea/pull/39025
@@ -298228,6 +298364,7 @@ CVE-2026-71187 - https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/whit
 CVE-2026-71189 - https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-272-02.json
 CVE-2026-71195 - https://bugs.launchpad.net/ossa/+bug/2161412
 CVE-2026-71195 - https://launchpad.net/bugs/2161412
+CVE-2026-71196 - https://launchpad.net/bugs/2158998
 CVE-2026-71198 - https://launchpad.net/bugs/2161330
 CVE-2026-7120 - https://github.com/fastify/fastify-static/security/advisories/GHSA-8pvw-jcv7-9cmj
 CVE-2026-71201 - https://bugs.launchpad.net/ironic/+bug/2162715
@@ -301489,7 +301626,9 @@ CVE-2026-7505 - https://github.com/nextlevelbuilder/goclaw/releases/tag/v3.9.0
 CVE-2026-7506 - https://github.com/wangzhongyang085/CVE/issues/2
 CVE-2026-75062 - https://github.com/google/langfun
 CVE-2026-75062 - https://github.com/google/langfun/issues/725
+CVE-2026-75064 - https://github.com/Caycon/cve-advisories/blob/main/2026/MMGIS/CVE-2026-75064.md
 CVE-2026-75065 - https://github.com/Caycon/cve-advisories/blob/main/2026/MMGIS/CVE-2026-75065.md
+CVE-2026-75066 - https://github.com/Caycon/cve-advisories/blob/main/2026/MMGIS/CVE-2026-75066.md
 CVE-2026-75067 - https://github.com/Caycon/cve-advisories/blob/main/2026/MMGIS/CVE-2026-75067.md
 CVE-2026-75068 - https://github.com/Caycon/cve-advisories/blob/main/2026/MMGIS/CVE-2026-75068.md
 CVE-2026-75069 - https://github.com/Caycon/cve-advisories/blob/main/2026/MMGIS/CVE-2026-75069.md
